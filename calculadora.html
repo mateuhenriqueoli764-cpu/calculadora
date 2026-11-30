@@ -1,24 +1,44 @@
 <!DOCTYPE html>
-<html lang="Pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>calculadora</title>
+    <title>Calculadora</title>
     <link rel="stylesheet" href="style.css">
-    <script src="calculadora.js"></script>
+    <script src="calculadora.js" defer></script>
 </head>
 <body>
-    <h1>Calculadora</h1>
-    <div class="container">
-    <input type="number"
-    id="num1"placeholder="Digite o primeiro número">
-    <input type="number"
-    id="num2"placeholder="Digite o segundo número">
-    <button onclick="calcular('soma')">Soma</button>
-    <button onclick="calcular('subtrai')">Subtraçao</button>
-    <button onclick="calcular('multiplica')">Multiplicaçao</button>
-    <button onclick="calcular('dividi')">Divisao</button>
-    <p id="resultado">Resultado:</p>
-    </div>
+    <main class="calculator" aria-label="Calculadora">
+        <div class="display" aria-live="polite">
+            <div id="expression" class="expression"></div>
+            <output id="resultado" class="result">0</output>
+        </div>
+
+        <div class="keypad">
+            <button class="key key-function" type="button" data-action="clear">C</button>
+            <button class="key key-function" type="button" data-action="toggle-sign">+/-</button>
+            <button class="key key-function" type="button" data-action="percent">%</button>
+            <button class="key key-operation" type="button" data-operation="/">÷</button>
+
+            <button class="key" type="button" data-number="7">7</button>
+            <button class="key" type="button" data-number="8">8</button>
+            <button class="key" type="button" data-number="9">9</button>
+            <button class="key key-operation" type="button" data-operation="*">×</button>
+
+            <button class="key" type="button" data-number="4">4</button>
+            <button class="key" type="button" data-number="5">5</button>
+            <button class="key" type="button" data-number="6">6</button>
+            <button class="key key-operation" type="button" data-operation="-">−</button>
+
+            <button class="key" type="button" data-number="1">1</button>
+            <button class="key" type="button" data-number="2">2</button>
+            <button class="key" type="button" data-number="3">3</button>
+            <button class="key key-operation" type="button" data-operation="+">+</button>
+
+            <button class="key key-zero" type="button" data-number="0">0</button>
+            <button class="key" type="button" data-action="decimal">.</button>
+            <button class="key key-operation" type="button" data-action="equals">=</button>
+        </div>
+    </main>
 </body>
 </html>
